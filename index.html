@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duddora Uniformes</title>
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="topo">
+        <div class="container">
+            <h1>Duddora Uniformes</h1>
+            <p>Uniformes para empresas, esportes e agronegócio</p>
+        </div>
+    </header>
+
+
+    <!-- MENU -->
+    <nav>
+        <img src="img/logo.png" alt="LogoDuddora" class="logo_menu">
+
+        <div class="menu-links">
+            <a href="#inicio">Início</a>
+            <a href="#esportivo">Esportivo</a>
+            <a href="#empresarial">Empresarial</a>
+            <a href="#agronegocio">Agronegócio</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </nav>
+
+    <!-- BANNER -->
+    <section id="inicio" class="banner">
+        <div class="banner-texto">
+            <h2>Uniformes personalizados para sua empresa ou equipe</h2>
+
+            <p>
+                Produzimos uniformes esportivos, empresariais e para o agronegócio
+                com qualidade e personalização.
+            </p>
+
+            <a href="#contato" class="btn-principal">
+                Solicitar Orçamento
+            </a>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="sobre">
+        <h2>Quem Somos</h2>
+
+        <p>
+            A Duddora Uniformes atua na fabricação de uniformes personalizados,
+            oferecendo conforto, qualidade e identidade visual para empresas,
+            equipes esportivas e produtores rurais.
+        </p>
+    </section>
+
+    <!-- PRODUTOS -->
+    <main>
+
+        <section id="esportivo" class="card">
+
+            <div class="carrossel-container" id="esportes">
+
+                <button class="btn prev" onclick="voltar('carrossel1')">❮</button>
+
+                <div class="carrossel" id="carrossel1">
+                    <img src="img/furia.jpeg">
+                    <img src="img/lazio.jpeg">
+                    <img src="img/atletico.jpeg">
+                    <img src="img/juventude.jpeg">
+                    <img src="img/uniao.jpeg">
+                </div>
+
+                <button class="btn next" onclick="avancar('carrossel1')">❯</button>
+
+            </div>
+
+            <h2>Uniforme Esportivo</h2>
+
+            <p>
+                Uniformes para futebol, vôlei, basquete e outras modalidades.
+            </p>
+
+            <button onclick="mostrarMensagem('Uniforme Esportivo')">
+                Solicitar Orçamento
+            </button>
+        </section>
+
+        <section id="empresarial" class="card">
+
+            <div class="carrossel-container" id="empresarial">
+
+                <button class="btn prev" onclick="voltar('carrossel2')">❮</button>
+
+                <div class="carrossel" id="carrossel2">
+                    <img src="img/emp1.jpeg">
+                    <img src="img/emp2.jpeg">
+                    <img src="img/emp3.jpeg">
+                    <img src="img/emp4.jpeg">
+                    <img src="img/emp5.jpeg">
+                </div>
+
+                <button class="btn next" onclick="avancar('carrossel2')">❯</button>
+
+            </div>
+
+            <h2>Uniforme Empresarial</h2>
+
+            <p>
+                Uniformes profissionais para empresas e equipes.
+            </p>
+
+            <button onclick="mostrarMensagem('Uniforme Empresarial')">
+                Solicitar Orçamento
+            </button>
+        </section>
+
+        <section id="agronegocio" class="card">
+
+            <div class="carrossel-container" id="agronegocio">
+
+                <button class="btn prev" onclick="voltar('carrossel3')">❮</button>
+
+                <div class="carrossel" id="carrossel3">
+                    <img src="img/agr1.jpeg">
+                    <img src="img/agr2.jpeg">
+                    <img src="img/agr3.jpeg">
+                    <img src="img/agr4.jpeg">
+                    <img src="img/agr5.jpeg">
+                </div>
+
+                <button class="btn next" onclick="avancar('carrossel3')">❯</button>
+
+            </div>
+
+            <h2>Camisas de Agronegócio</h2>
+
+            <p>
+                Camisas personalizadas para fazendas, eventos e cooperativas.
+            </p>
+
+            <button onclick="mostrarMensagem('Camisas de Agronegócio')">
+                Solicitar Orçamento
+            </button>
+        </section>
+
+    </main>
+
+    <!-- DIFERENCIAIS -->
+    <section class="diferenciais">
+        <h2>Por que escolher a Duddora?</h2>
+
+        <div class="itens">
+            <div>
+                <h3>Qualidade</h3>
+                <p>Materiais resistentes e confortáveis.</p>
+            </div>
+
+            <div>
+                <h3>Personalização</h3>
+                <p>Uniformes adaptados à identidade da sua marca.</p>
+            </div>
+
+            <div>
+                <h3>Atendimento</h3>
+                <p>Suporte rápido e acompanhamento do pedido.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato">
+
+        <h2>Solicite seu orçamento</h2>
+
+        <p>
+            Entre em contato pelo WhatsApp para receber atendimento.
+        </p>
+
+        <a href="https://api.whatsapp.com/send?phone=5548992087373&text=Ol%C3%A1%20estou%20interessado%20em%20seus%20produto"
+            target="_blank" class="btn-whatsapp">
+            Falar no WhatsApp
+        </a>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <h3>Duddora Uniformes</h3>
+
+        <p>WhatsApp: (48) 99208-7373</p>
+
+        <p>Email: contato@duddora.com.br</p>
+
+        <p>
+            © 2025 Duddora Uniformes - Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
